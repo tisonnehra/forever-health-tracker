@@ -3,10 +3,11 @@ import type {
   HealthReport,
   MedicalRecord,
   Profile,
+  TimelineEvent,
   Vaccination,
   WeightEntry,
 } from '@/types'
-import { calcBMI, uid } from '@/lib/utils'
+import { uid } from '@/lib/utils'
 
 const DEFAULT_HEIGHT = 172
 
@@ -50,4 +51,4 @@ export const seedChat: ChatMessage[] = [
   },
 ]
 
-export const seedTimeline: any[] = []
+export const seedTimeline: TimelineEvent[] = []
