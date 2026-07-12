@@ -63,7 +63,7 @@ export function MedicalHistory() {
         prev.map((r) : MedicalRecord => (r.id === editingId ? { ...r, ...form, name: form.name.trim() } : r)),
       )
     } else {
-      setMedical((prev) => [{ id: uid(), ...form, name: form.name.trim() }, ...prev])
+      setMedical((prev) => [{ id: uid(), ...form, name: form.name.trim(), doctor: '', status: '' }, ...prev])
     }
     setOpen(false)
     setForm(emptyForm)
